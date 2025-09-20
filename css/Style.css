@@ -1,0 +1,62 @@
+/* General body styles */
+body {
+    background-color: lightcyan;    /* Sets a light blue background for the page */
+    text-align: center;             /* Centers all content horizontally */
+    font-family: sans-serif;        /* Uses a clean, standard font */
+    margin: 0;                      /* Removes default body margin */
+    padding: 0;                     /* Removes default body padding */
+}
+
+/* Title styling */
+h1 {
+    font-size: 5rem;                /* Increases the title font size to be very large */
+    color: #333;                    /* Sets a dark gray color for the title */
+    margin-top: 2rem;               /* Adds some space above the title */
+}
+
+/* Main game container */
+.container {
+    height: 90vh;                   /* Sets the container height to be 90% of the viewport height */
+    display: flex;                  /* Uses flexbox to align content */
+    justify-content: center;        /* Centers content horizontally */
+    align-items: center;            /* Centers content vertically */
+}
+
+/* Game board styling */
+.game {
+    height: 80vmin;                 /* Sets the game board size to be 80% of the smaller viewport dimension */
+    width: 80vmin;
+    display: grid;                  /* Uses a grid layout for a 3x3 board */
+    grid-template-columns: repeat(3, 1fr); /* Creates three equal-width columns */
+    grid-template-rows: repeat(3, 1fr);    /* Creates three equal-height rows */
+    gap: 2vmin;                     /* Adds space between the grid cells */
+}
+
+/* Individual game cell styling */
+.box {
+    background-color: #f0f0f0;      /* Light gray background for the cells */
+    border-radius: 2rem;            /* Rounds the corners of the cells */
+    border: none;                   /* Removes any default border */
+    box-shadow: 0 0 1.5rem rgba(0, 0, 0, 0.4); /* Adds a significant drop shadow */
+    font-size: 12vmin;              /* Sets a very large font size for the 'X' and 'O' */
+    color: #000;                    /* Default text color */
+    display: flex;                  /* Uses flexbox to center the content */
+    justify-content: center;        /* Centers the content horizontally */
+    align-items: center;            /* Centers the content vertically */
+    cursor: pointer;                /* Changes the cursor to a pointer on hover */
+    transition: background-color 0.3s; /* Smooth transition for hover effect */
+}
+
+/* Hover effect for cells */
+.box:hover {
+    background-color: #e0e0e0;      /* Darker gray on hover to provide feedback */
+}
+
+/* Specific colors for 'X' and 'O' */
+.box.x {
+    color: green;                   /* Sets the 'X' to a green color */
+}
+
+.box.o {
+    color: black;                   /* Sets the 'O' to a black color */
+}
